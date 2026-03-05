@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>Guilherme Cordeiro - Matriculado</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    padding: 40px;
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #667eea;
+}
+
+h1 {
+    color: #333;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.student-info {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.student-info p {
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: background 0.3s ease;
+}
+
+tr:hover td {
+    background: #f8f9ff;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+.nota-baixa {
+    color: #e74c3c;
+    font-weight: bold;
+    animation: pulse 2s infinite;
+}
+
+.nota-alta {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin: 10px 5px;
+    cursor: pointer;
+    border: none;
+    font-size: 1em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(102, 126, 234, 0.6);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.calculo {
+    margin-top: 30px;
+    padding: 25px;
+    border: 2px dashed #667eea;
+    background: linear-gradient(135deg, #f8f9ff 0%, #e8ecff 100%);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.calculo h3 {
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.calculo p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<a href='../index.html' class='btn'>← Voltar</a><a href='../pdfs/50240609.pdf' class='btn' target='_blank'>📄 Abrir PDF</a><div class='header'><h1>📋 Relatório Individual - AT</h1></div><div class='student-info'><p>👤 <b>Aluno:</b> Guilherme Cordeiro - Matriculado</p><p>🎓 <b>Matrícula:</b> 50240609</p><p>📚 <b>Turma:</b> 2JID</p></div><table><tr><th>📖 Disciplina</th><th>📊 Nota</th></tr><tr><td>codigo</td><td>50240609,0</td></tr><tr><td>aluno</td><td>Guilherme Cordeiro - Matriculado</td></tr><tr><td>turma</td><td>2JID</td></tr><tr><td>PAW</td><td>⚠️ <span class='nota-baixa'>3,0</span></td></tr><tr><td>POOI</td><td>✅ <span class='nota-alta'>10,0</span></td></tr><tr><td>PVB</td><td>⚠️ <span class='nota-baixa'>5,0</span></td></tr><tr><td>BD</td><td>✅ <span class='nota-alta'>6,0</span></td></tr><tr><td>MEDIA</td><td>✅ <span class='nota-alta'>6,0</span></td></tr></table>
+        <div class="calculo">
+            <h3>🧮 Cálculo da Média Técnica (AT)</h3>
+            <p><b>Fórmula:</b> Média AT = (Soma das Notas) / (Número de Disciplinas)</p>
+            <p><b>Conta:</b> (3,0 + 10,0 + 5,0 + 6,0) / 4</p>
+            <p><b>Resultado:</b> 
+        <span class='nota-alta'>✅ 6,0</span></p></div>
+</div>
+</body>
+</html>

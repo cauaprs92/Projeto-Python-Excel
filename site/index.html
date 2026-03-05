@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+<head>
+<meta charset='utf-8'>
+<title>Relatórios AT - 4ºB</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    padding: 40px;
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2.2em;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 1.1em;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 15px 0;
+}
+
+li a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #f8f9ff 0%, #e8ecff 100%);
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+li a:hover {
+    transform: translateX(10px);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.matricula {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📚 Relatórios Individuais</h1>
+<p class="subtitle">POOI 4ºB - Clique em um nome para visualizar</p>
+<ul>
+<li><a href='pages/50240609.html'><span>👤 Guilherme Cordeiro - Matriculado</span><span class='matricula'>📋 50240609</span></a></li>
+<li><a href='pages/50240363.html'><span>👤 Mateus Ricardo - Matriculado</span><span class='matricula'>📋 50240363</span></a></li>
+<li><a href='pages/50240385.html'><span>👤 Cauã Rodrigo - Matriculado</span><span class='matricula'>📋 50240385</span></a></li>
+
+</ul>
+</div>
+</body>
+</html>
